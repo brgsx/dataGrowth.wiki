@@ -11,3 +11,7 @@ Airbnb:
 Uber:
 **How Uber is turning everyone in the company into a data scientist:**
 * https://venturebeat.com/2019/08/01/ibm-debuts-integrations-and-consulting-services-for-red-hats-openshift-container-platform/
+
+Netflix:
+**Python at Netflix:**
+* https://medium.com/netflix-techblog/python-at-netflix-bba45dae649e
