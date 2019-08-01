@@ -14,3 +14,7 @@
 # Netflix:
 **Python at Netflix:**
 * https://medium.com/netflix-techblog/python-at-netflix-bba45dae649e
+
+# Linkedin:
+**Driving Business Decisions Using Data Science and Machine Learning:**
+* https://engineering.linkedin.com/blog/2019/05/driving-business-decisions-using-data-science-and-machine-learni
